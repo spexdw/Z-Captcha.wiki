@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
    <meta charset="UTF-8">
-   <title>Z-Captcha Wiki</title>
 </head>
 <body>
    <h1>🛡️ Z-Captcha Wiki</h1>
